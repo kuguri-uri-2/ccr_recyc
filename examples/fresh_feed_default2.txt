@@ -1,0 +1,17 @@
+# Fresh feed from RXRFD in Default2.var, before FDMAP and recycle.
+# This file is a verification input for the HYSYS Default2 case.
+temperature_C = 105.7000023983
+pressure_kPa = 800
+molar_flow_kmol_h = 461.311888599
+
+[mole_fractions]
+MBP6	0.02614136968174
+SBP6	8.843819977965e-16
+NP6	5.920479769655e-13
+5N6	0.09182079316346
+A6	0.1170026919619
+6N6	0.09136720502133
+MBP7	0.4562509374293
+SBP7	0.2049845640811
+NP7	0.002457135812002
+5N7	0.009975302848648

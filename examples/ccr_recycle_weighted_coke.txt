@@ -1,0 +1,64 @@
+# CCR_SECTION_V1
+# Fresh-feed CCR flowsheet; all recycle returns to the first bed.
+# Signed heavy-lump algebraic continuation is explicit; set its limit to 0 for strict mode.
+# The specified Calibration Factors supply load-dependent pressure resistances.
+# Bed geometry is part of the equipment configuration.
+mechanism_file = ../reference/installed_model/at_catref.mch
+kinetics_file = ../reference/recycle_kinetics.csv
+calibration_file = Default.CSV
+calibration_reference_file = ../reference/calibration_factors.CSV
+thermo_file = ../reference/thermo/ideal_enthalpy.txt
+molecular_weights_file = ../reference/thermo/molecular_weights.txt
+beds = 3
+particle_density_kg_m3 = 560
+particle_diameter_m = 0.00212
+void_fraction = 0.59999999999999998
+catalyst_circulation_kg_h = 1200
+regenerated_coke_wt_percent = 0
+# Bed integrator tolerances for the iterative flowsheet example.
+relative_tolerance = 1e-3
+absolute_tolerance_kmol_s = 1e-8
+coc_absolute_tolerance_wt_percent = 1e-5
+coc_relative_tolerance = 1e-5
+coc_max_iterations = 12
+signed_trace_fraction_limit = 1e-6
+outlet_trace_cleanup_fraction_limit = 1e-9
+pressure_model = load_dependent
+coke_consumption = weighted
+
+[bed1]
+catalyst_weight_kg = 6500
+reaction_path_length_m = 0.5
+temperature_bias_C = 0
+recycle_gas_fraction = 1
+bypass_fraction = 0
+
+[bed2]
+catalyst_weight_kg = 11500
+reaction_path_length_m = 0.7
+temperature_bias_C = 0
+recycle_gas_fraction = 0
+bypass_fraction = 0
+
+[bed3]
+catalyst_weight_kg = 27000
+reaction_path_length_m = 0.9
+temperature_bias_C = 0
+bypass_fraction = 0
+
+[recycle]
+separator_properties_file = ../reference/thermo/critical_properties.txt
+refsrk_components_file = ../REFSRK_components_direct.csv
+refsrk_interactions_directory = ../reference/thermo/refsrk
+# H2HC.BLK.TOTAL_H2HC_MOL, PSEP.BLK.PROD_TEMP and PSEP.BLK.PROD_PRES
+hydrogen_to_feed_ratio = 2
+wait_temperature_C = 510
+separator_temperature_C = 28
+separator_pressure_kPa = 350
+product_temperature_C = 30
+product_pressure_kPa = 825
+hot_end_approach_C = 70
+flow_absolute_tolerance_kmol_h = 1e-5
+flow_relative_tolerance = 1e-5
+pressure_tolerance_kPa = 0.001
+max_iterations = 40
