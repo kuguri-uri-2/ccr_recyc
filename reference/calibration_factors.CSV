@@ -1,0 +1,143 @@
+Reformer Factor Set,Default
+Version: , 7
+Description:,Default Calibration Factor Set
+Created:,23-May-2006, 11:55
+Modified:,18-Nov-2026, 17:27
+Number Of Beds:,3
+Number of Calibration Factors:,73
+Number of Advanced Factors:,14
+Number of Other Factors:,24
+Number of Kinetic Factors:,13
+EthylBenzene Isomerization Factor,0.6906083842
+MetaXylene Isomerization Factor,5.496135538
+OrthoXylene Isomerization Factor,2.955905328
+IC4 Isomerization,-46.59807325
+IC5 Isomerization,-59.11253086
+Ethylene Isomerization Factor,-2.054576664
+Propylene Isomerization Factor,-1.800084522
+Butylene Isomerization Factor,-1.277290907
+Pentene Isomerization Factor,10.6342628
+Hexene Isomerization Factor,2.16568755
+Heptene Isomerization Factor,0.1481857
+Octene Isomerization Factor,-2.789918759
+C5 Cyclization,1
+C6 Multi-branch isomerization,100
+C7 Multi-branch isomerization,100
+C8 Multi-branch isomerization,100
+C6 Single-branch isomerization,100
+C7 Single-branch isomerization,100
+C8 Single-branch isomerization,100
+LightEndTuning C1,2.015395218
+LightEndTuning C2,2.246785214
+LightEndTuning C3,2.054511698
+LightEndTuning C4,5
+KineticPathwayTuning Dehydrogenation,0.9503575175
+KineticPathwayTuning Hydrocracking,0.7715769165
+KineticPathwayTuning Multi-branch isomerization,0.9180037512
+KineticPathwayTuning Single-Branch Isomerization,0.9968159935
+KineticPathwayTuning Ring Closure,0.4985239959
+KineticPathwayTuning Ring Expansion,0.942822569
+DehydrogenationTuning C7 Naphthenics,0.84736
+DehydrogenationTuning C8 Naphthenics,0.40727
+RingClosureTuning C5,3
+RingClosureTuning C6,11.68207404
+RingClosureTuning C7,0.3774813505
+RingClosureTuning C8,0.6341879501
+RingClosureTuning C9,1.2
+RingClosureTuning C10,1.078566219
+CrackingClosureTuning C5,0.8704174808
+CrackingClosureTuning C6,2
+CrackingClosureTuning C7,1.91293651
+CrackingClosureTuning C8,2.883298534
+CrackingClosureTuning C9,1.418545308
+CrackingClosureTuning C10,1.145187762
+CrackingClosureTuning C11,0.1
+C6 Multi-branch isomerization,1
+C7 Multi-branch isomerization,1
+C6 Single-branch isomerization,1
+C7 Single-branch isomerization,1
+RingExpansionTuning C6,3.870246646
+RingExpansionTuning C7,1.402344922
+RingExpansionTuning C8,2.461734976
+General Coke Activity for All Reactors,77.56718142
+Reactor 2 Coke Activity,0.8734661391
+Reactor 3 Coke Activity,1.26645104
+DP Reactor 2 Heater,188.7884615
+DP Reactor 3 Heater,72.80930191
+DP Product Separator,265.4294287
+DP Compressor Discharge,30.26095367
+DP Compressor Suction ,-486.76102
+DP Reactor 1 ,0.1452296819
+DP Reactor 2 ,0.08794288156
+DP Reactor 3 ,0.1466799699
+Global Activity Reactor 1 ,3.583970039
+Global Activity Reactor 2 ,1.178532659
+Global Activity Reactor 3 ,0.5915395064
+PinningCoeff Reactor 1 ,0.1652658497
+PinningCoeff Reactor 2 ,0.2107072052
+PinningCoeff Reactor 3 ,0.2585111545
+RON Activity C5+ RON,10.09719762
+RON Activity C6+ RON,11.59279171
+MON Activity C5+ MON,-0.607001788
+MON Activity C6+ MON,-0.6474770529
+Murphree Efficiency,0.99
+Reactor 1 Overall Catalyst Activity,1
+Reactor 1 Single-branch isomerization,1
+Reactor 1 Multi-branch isomerization,1
+Reactor 1 Iso-paraffin Isomerization,1
+Reactor 1 Ring Closure,1
+Reactor 1 Ring expansion,1
+Reactor 1 Dehydrogenation,1
+Reactor 1 Hydrogenolysis,1
+Reactor 1 Hydrocracking,1
+Reactor 1 Hydrogenolysis/Dealkylation,1
+Reactor 1 Hydrocracking/Dealkylation,1
+Reactor 1 Polymerization,1
+IC4 Isomerization,7
+IC5 Isomerization,9
+FOE Density H2,0.3496
+FOE Density Methane,0.837
+FOE Density Ethane,0.8805
+FOE Density Ethylene,0.8877
+Minimum Activity,1
+COC Response Factor,0
+Distribution Factor,1
+Metal Deactivation Function - Intercept,1.0121
+Metal Deactivation Function - 1st Order Coeff.,-0.010851
+Metal Deactivation Function - 2nd Order Coeff.,0.00025114
+Metal Deactivation Function - 3rd Order Coeff.,1.2483e-05
+Metal Deactivation Function - 4th Order Coeff.,-3.082e-06
+Acid Deactivation Function - Intercept,1.0121
+Acid Deactivation Function - 1st Order Coeff.,-0.010851
+Acid Deactivation Function - 2nd Order Coeff.,0.00025114
+Acid Deactivation Function - 3rd Order Coeff.,1.2483e-05
+Acid Deactivation Function - 4th Order Coeff.,-3.082e-06
+Heater Eff. Reactor 1,0.65
+Heater Eff. Reactor 2,0.65
+Heater Eff. Reactor 3,0.65
+Single-Branch Isomerization Activation Energy,20.129
+Multi-branch isomerization Activation Energy,20.129
+Ring Closure Activation Energy,25.673
+Ring Expansion Activation Energy,20.129
+Dehydrogenation Activation Energy,24
+Hydrogenolysis Activation Energy,31.444
+Hydrocracking Activation Energy,22.677
+Hydrogenolysis/Dealkylation Activation Energy,31.444
+Hydrodealkylation Activation Energy,29.3
+Polymerization Activation Energy,20.129
+Paraffin coking Activation Energy,45.362
+Naphthenic Coking Activation Energy,24.74
+Aromatic Coking Activation Energy,23.708
+0.5
+0.5
+0.5
+0.5
+0.3333333333
+0.3333333333
+0.3333333333
+0.3333333333
+0.3333333333
+0.3333333333
+0.5
+0.5
+Fractionator Type,1
